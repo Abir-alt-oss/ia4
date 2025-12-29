@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #111;
+  color: #fff;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+  background-color: #222;
+}
+
+header input {
+  padding: 10px;
+  width: 60%;
+  max-width: 400px;
+  border-radius: 5px;
+  border: none;
+  margin-top: 10px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.movie {
+  background-color: #1c1c1c;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.movie img {
+  width: 100%;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h3 {
+  margin: 0;
+}
+
+.movie-info span {
+  float: right;
+  color: #00e676;
+}
+
+.overview {
+  padding: 10px;
+  font-size: 14px;
+}
